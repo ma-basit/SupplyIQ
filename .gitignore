@@ -1,0 +1,41 @@
+# Environment variables and credentials
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+
+# Dataset files
+data/raw/
+data/processed/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Testing cache
+.pytest_cache/
+
+# macOS system files
+.DS_Store
+
+logs/
+
+# Locally generated model artifacts and prediction exports
+artifacts/
+# Local learning notes and development-only files
+docs/LEARNING_GUIDE.md
+docs/INTERVIEW_PREPARATION.md
+docs/IMPLEMENTATION_STATUS.md
+docs/PROJECT_BACKLOG.md
+docs/PROJECT_RESULTS.md
+SUPPLYIQ_HANDOVER.md
+reports/
+1.ipynb
+*.session.sql
+.vscode/
+.ruff_cache/
+.env.*
+!.env.example
